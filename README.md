@@ -86,7 +86,7 @@ Get-FileHash .\CodexProxySwitcher-0.0.1-win-x64-mingw.zip -Algorithm SHA256
 | 配置 | `%APPDATA%\CodexProxySwitcher\settings.json` | 同路径（Windows），其余平台走各自的标准配置目录 |
 | 启动方式 | AppUserModelID 激活 + 临时改用户环境变量 | 三平台各自的后端，见下 |
 | 依赖 | 需要 .NET 9 运行时（或自包含包） | 无额外运行时，windeployqt / macdeployqt 收全依赖 |
-| 授权 | MIT | MIT |
+| 授权 | MIT | GPL-3.0 |
 
 两边共用同一份配置文件，交替使用不会互相清空设置（见「配置位置」）。
 
@@ -346,4 +346,10 @@ codex-proxy-switcher-qt/
 
 ## 许可证
 
-MIT。界面与实现为本项目原创，思路沿用原项目；原项目同样为 MIT 授权。
+本项目以 **GNU General Public License v3.0** 授权，完整条款见仓库根目录的 [LICENSE](LICENSE)。
+
+这是强著佐权（copyleft）许可：你可以自由使用、修改和分发，但分发修改后的版本时，必须同样以 GPL-3.0 公开完整源码，
+并保留版权与许可声明。
+
+界面与实现为本项目原创（Qt 6 / C++17 重写），思路参考 [hloolx/codex-proxy-switcher-win](https://github.com/hloolx/codex-proxy-switcher-win)；
+该项目为 MIT 授权，其原有的版权与许可声明不因本项目采用 GPL-3.0 而改变。
