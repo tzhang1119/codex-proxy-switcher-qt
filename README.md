@@ -5,6 +5,25 @@
 
 核心行为保持不变：**启动 Codex 前，只在它自己的进程链上注入代理环境变量，启动后立即恢复，不修改系统全局代理。**
 
+## 下载 / Download
+
+Windows x64 免安装版，解压即用，目标机器不需要装 Qt，也不需要 .NET 运行时：
+
+**[下载 CodexProxySwitcher-0.0.1-win-x64-mingw.zip](https://github.com/tzhang1119/codex-proxy-switcher-qt/releases/download/v0.0.1/CodexProxySwitcher-0.0.1-win-x64-mingw.zip)**（14.1 MB）
+
+- 版本列表与更新记录：[Releases](https://github.com/tzhang1119/codex-proxy-switcher-qt/releases)
+- SHA256：`A73362C9D11526AB71D1D427EBDA953060E30537D04394E1E3D9DE8A3514C5F6`
+
+下载后可自行校验：
+
+```powershell
+Get-FileHash .\CodexProxySwitcher-0.0.1-win-x64-mingw.zip -Algorithm SHA256
+```
+
+> 包未做代码签名，首次运行若被 SmartScreen 拦截，点「更多信息」→「仍要运行」即可。
+
+目前只提供 Windows x64 构建，macOS / Linux 请按下方「构建」一节自行编译。
+
 ************************************
 我已经把项目的目录变为C:\0prs\codex-start-pre-proxy项目
 请调整:
