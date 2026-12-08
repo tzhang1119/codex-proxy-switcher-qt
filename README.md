@@ -12,7 +12,7 @@ Windows x64 免安装版，解压即用，目标机器不需要装 Qt，也不�
 **[下载 CodexProxySwitcher-0.0.1-win-x64-mingw.zip](https://github.com/tzhang1119/codex-proxy-switcher-qt/releases/download/v0.0.1/CodexProxySwitcher-0.0.1-win-x64-mingw.zip)**（14.1 MB）
 
 - 版本列表与更新记录：[Releases](https://github.com/tzhang1119/codex-proxy-switcher-qt/releases)
-- SHA256：`A73362C9D11526AB71D1D427EBDA953060E30537D04394E1E3D9DE8A3514C5F6`
+- SHA256：`6963F82F96FCCD66E2CEEA3CF7C5CCD7003E7930E81BC3438DBB4BD3357128DE`
 
 下载后可自行校验：
 

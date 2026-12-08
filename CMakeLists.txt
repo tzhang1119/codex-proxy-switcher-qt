@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.19)
 
 project(CodexProxySwitcher
-    VERSION 0.4.0
+    VERSION 0.0.1
     DESCRIPTION "Cross-platform launcher for Codex Desktop with native / proxy startup modes"
     LANGUAGES CXX)
 

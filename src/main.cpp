@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
     if (Cli::looksLikeCli(argc, argv)) {
         QCoreApplication cliApp(argc, argv);
         QCoreApplication::setApplicationName(QStringLiteral("CodexProxySwitcher"));
-        QCoreApplication::setApplicationVersion(QStringLiteral("0.4.0"));
+        QCoreApplication::setApplicationVersion(QStringLiteral("0.0.1"));
         return Cli::run(QCoreApplication::arguments());
     }
 
@@ -23,7 +23,7 @@ int main(int argc, char *argv[])
 
     QApplication::setApplicationName(QStringLiteral("CodexProxySwitcher"));
     QApplication::setApplicationDisplayName(QStringLiteral("Codex Proxy Switcher"));
-    QApplication::setApplicationVersion(QStringLiteral("0.4.0"));
+    QApplication::setApplicationVersion(QStringLiteral("0.0.1"));
     // 刻意不设置 organizationName：Windows 下配置目录保持 %APPDATA%\CodexProxySwitcher
     QApplication::setWindowIcon(AppIcon::create(256));
     QApplication::setQuitOnLastWindowClosed(false);

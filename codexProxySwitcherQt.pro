@@ -20,7 +20,7 @@ QT += widgets network concurrent
 
 TEMPLATE = app
 TARGET   = CodexProxySwitcher
-VERSION  = 0.4.0
+VERSION  = 0.0.1
 
 CONFIG += c++17
 CONFIG -= console

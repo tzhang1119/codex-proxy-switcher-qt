@@ -16,7 +16,7 @@
 
 namespace {
 
-const char *kVersion = "0.4.0";
+const char *kVersion = "0.0.1";
 
 // 退出码：0 成功 / 1 启动失败 / 2 参数或目标问题
 enum ExitCode { kOk = 0, kLaunchFailed = 1, kUsageOrTarget = 2 };
