@@ -30,6 +30,14 @@ ui_*.h
 Makefile*
 *build-*
 build/
+dist/
+.release/
+
+# 分发包产物，走 GitHub Releases 而不是进仓库
+/*.zip
+
+# 构建脚本要入库：上面的 *build-* 会连带屏蔽 packaging/build-*.ps1 / *.sh
+!packaging/build-*
 *.qm
 *.prl
 *.qmlls.ini
